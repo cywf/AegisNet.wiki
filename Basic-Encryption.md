@@ -18,4 +18,4 @@ In AegisNet, we use both types of encryption, depending on the specific requirem
 
 ## Next Steps
 
-Understanding basic encryption is the first step towards understanding more advanced encryption techniques, such as [Homomorphic Encryption](), which we plan to use in AegisNet. For more information on our use of encryption, check out our [Roadmap](https://github.com/users/cywf/projects/30).
+Understanding basic encryption is the first step towards understanding more advanced encryption techniques, such as [Homomorphic Encryption](https://github.com/cywf/AegisNet/wiki/Homomorphic-Encryption), which we plan to use in AegisNet. For more information on our use of encryption, check out our [Roadmap](https://github.com/users/cywf/projects/30).
